@@ -1,4 +1,16 @@
 
+# OBJETIVO
+Transformar datos numéricos crudos en un resumen legible usando variables, operadores y template literals.
+
+### Entradas:
+ Dos constantes al inicio del archivo: km (número decimal ≥ 0) y minutos (entero > 0). Hoy no se valida: se asume que los datos son correctos.
+
+### Restricciones:
+Sin condicionales ni ciclos (se ven en el día 2). Redondeo con Math.round(valor * 100) / 100. Solo let y const.
+
+### Salidas: 
+ Un texto con el formato: Recorrido: 42.5 km (26.41 mi) | Duración: 2 h 5 min | Velocidad: 20.4 km/h.
+
 # Análisis: Escribe en el README la fórmula de cada cálculo, como lo harías en PSeInt.
 
 Convertir kilómetros a millas (1 km = 0.621371 mi) redondeando a 2 decimales.
@@ -60,28 +72,13 @@ Ejemplo: Caso borde: km = 0, minutos = 45 → Recorrido: 0 km (0 mi) | Duración
 los resultados fueron:
 
 
-Entrada Km = 42.5
-26.41
-minutos = 125
-horas:2|division entera5
-20.4
-Recorrido: 42.5 Km (26.41mi) | Duración: 2h 5 | Velocidad: 20.4 km/h. 
-
-
-Entrada Km = 10
-6.21
-minutos = 60
-horas:1|division entera0
-10.0
-Recorrido: 10 Km (6.21 mi) | Duración: 1h 0 min | Velocidad: 10 km/h.
-
-
-Entrada Km = 0
-0
-minutos = 45
-horas:0|division entera45
-0.0
-Recorrido: 0 Km (0 mi) | Duración: 0h 45 min | Velocidad: 0 km/h.  
+| Tipo de prueba | Entrada (Km) | Tiempo (minutos) | Resultado esperado | Resultado obtenido | Estado |
+|---|---:|---:|---|---|---|
+| Ejemplo 1 | 42.5 | 125 | 26.41 mi · 2 h 5 min · 20.4 km/h | 26.41 mi · 2 h 5 min · 20.4 km/h | Correcto |
+| Ejemplo 2 | 10 | 60 | 6.21 mi · 1 h 0 min · 10 km/h | 6.21 mi · 1 h 0 min · 10 km/h | Correcto |
+| Ejemplo 3 | 0 | 45 | 0 mi · 0 h 45 min · 0 km/h | 0 mi · 0 h 45 min · 0 km/h | Correcto |
+| Caso propio 1 | 100.000 | 800 | 62.137,1 mi · 13 h 20 min · 7.500 km/h | 62.137,1 mi · 13 h 20 min · 7.500 km/h | Correcto |
+| Caso propio 2 | 100.000.000.000 | 5.000.000 | 62.137.100.000 mi · 83.333 h 20 min · 1.200.000 km/h | 62.137.100.000 mi · 83.333 h 20 min · 1.200.000 km/h | Correcto |
 
 a lo que se puede deducir que los resultados coinciden y acepta hacer casos bordes, apesar de que cada ejercicio contiene muchas lineas 
 de codigo funciona y cumple con los requerimientos.
