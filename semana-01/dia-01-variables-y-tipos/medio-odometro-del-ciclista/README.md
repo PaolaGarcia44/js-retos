@@ -1,7 +1,7 @@
 
 # OBJETIVO
 Transformar datos numéricos crudos en un resumen legible usando variables, operadores y template literals.
-
+## CONDICIONES 
 ### Entradas:
  Dos constantes al inicio del archivo: km (número decimal ≥ 0) y minutos (entero > 0). Hoy no se valida: se asume que los datos son correctos.
 

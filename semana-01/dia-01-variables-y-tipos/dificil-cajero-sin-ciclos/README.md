@@ -58,8 +58,8 @@ Entrada: 1000 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x 0, 2.
 ## APLICACIÓN DE DESARROLLO DE EJERCICIO
 
 
-1. DeclarO las constantes con los valores de cada denominación.
-2. RecibE el monto y lo conviertes a número con Number(respuesta).
+1. Declaro las constantes con los valores de cada denominación.
+2. Recibe el monto y lo conviertes a número con Number(respuesta).
 3. Guarda el monto en restante.
 4. Utiliza Math.floor() para calcular cuántos billetes caben.
 5. Utiliza % para obtener el dinero que queda pendiente.
