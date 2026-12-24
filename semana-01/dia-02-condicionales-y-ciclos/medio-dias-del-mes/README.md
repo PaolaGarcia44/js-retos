@@ -36,23 +36,34 @@ Si alguno de los datos ingresados no cumple las validaciones, se muestra el mens
 ## RESULTADOS ESPERADOS
 
 - Ejemplo: Entrada mes = 2, año = 2024 → 29 (bisiesto).
+
 - Ejemplo: Entrada mes = 2, año = 1900 → 28 (divisible entre 100 pero no entre 400).
+
 - Ejemplo: Entrada mes = 2, año = 2000 → 29.
+
 - Ejemplo: Entrada mes = 11, año = 2026 → 30.
+
 - Ejemplo: Caso borde: mes = 13, año = 2026 → Entrada inválida: el mes debe estar entre 1 y 12.
+
 - Ejemplo: Caso borde: mes = "abc" → Entrada inválida: el mes debe ser un número.
+
+- Ejemplo 1: Caso de año fuera del rango: entrada 2027 → Entrada inválida: año fuera del rango.
+
+- Ejemplo 2: Caso de año válido: entrada 1998 y mes 2 → Año válido: 1998. Se continúa con la evaluación del mes para determinar la cantidad de días.
+
+
 
 ## RESULTADOS ARROJADOS 
 
-| N.º | Año ingresado | Mes ingresado | Resultado arrojado |
-|---:|---:|---:|---|
-| 1 | 2024 | 2 | El mes tiene 29 días |
-| 2 | 2024 | 2 | El mes tiene 29 días (año bisiesto) |
-| 3 | 1900 | 2 | El mes tiene 28 días (año no bisiesto) |
-| 4 | 2000 | 2 | El mes tiene 29 días (año bisiesto) |
-| 5 | 2026 | 11 | El mes tiene 30 días |
-| 6 | 2026 | 13 | Entrada inválida: mes fuera del rango |
-| 7 | 2026 | abc | Entrada inválida: el mes no es un número |
+- Caso 1: Año 2024, mes 2 → El mes tiene 29 días.
+- Caso 2: Año 2024, mes 2 → El mes tiene 29 días (año bisiesto).
+- Caso 3: Año 1900, mes 2 → El mes tiene 28 días (año no bisiesto).
+- Caso 4: Año 2000, mes 2 → El mes tiene 29 días (año bisiesto).
+- Caso 5: Año 2026, mes 11 → El mes tiene 30 días.
+- Caso 6: Año 2026, mes 13 → Entrada inválida: mes fuera del rango.
+- Caso 7: Año 2026, mes abc → Entrada inválida: el mes no es un número.
+- Caso 8: Año 2027 → Entrada inválida: año fuera del rango.
+- Caso 9: Año 1998, mes 2 → Año válido: 1998. La ejecución continúa con la evaluación del mes.
 
 
 
@@ -79,13 +90,15 @@ readline: permite recibir datos ingresados por el usuario desde la terminal de N
 
 | Caso | Año | Mes | Condición evaluada | Resultado esperado | Resultado obtenido | Estado |
 |---:|---:|---:|---|---|---|---|
-| 1 | 2024 | 2 | Año bisiesto divisible entre 4 y no entre 100 | 29 días | 29 días | Correcto |
+| 1 | 2024 | 2 | Divisible entre 4 y no entre 100 | 29 días | 29 días | Correcto |
 | 2 | 2024 | 2 | Año bisiesto | 29 días | 29 días | Correcto |
 | 3 | 1900 | 2 | Divisible entre 100, pero no entre 400 | 28 días | 28 días | Correcto |
 | 4 | 2000 | 2 | Divisible entre 400 | 29 días | 29 días | Correcto |
 | 5 | 2026 | 11 | Mes con 30 días | 30 días | 30 días | Correcto |
 | 6 | 2026 | 13 | Mes fuera del rango de 1 a 12 | Entrada inválida | Entrada inválida: mes fuera del rango | Correcto |
-| 7 | 2026 | abc | Mes con caracteres no numéricos | Entrada inválida | Entrada inválida: el mes no es un número | Correcto |
+| 7 | 2026 | abc | Entrada no numérica | Entrada inválida | Entrada inválida: el mes no es un número | Correcto |
+| 8 | 2027 | — | Año fuera del rango permitido | Entrada inválida | Entrada inválida: año fuera del rango | Correcto |
+| 9 | 1998 | 2 | Año válido y mes de febrero | 28 días | Pendiente de verificar | Pendiente |
 
 # Complejidad temporal y espacial
 El programa tiene una complejidad temporal constante porque realiza una cantidad fija de operaciones, independientemente del año o del mes ingresado.

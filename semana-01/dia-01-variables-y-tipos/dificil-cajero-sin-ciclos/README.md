@@ -33,10 +33,18 @@ que se complete ese valor
 ### RESULTADOS ESPERADOS
 
 - Ejemplo: Entrada 187000 → 100.000 x1, 50.000 x1, 20.000 x1, 10.000 x1, 5.000 x1, 2.000 x1, 1.000 x0 · Total piezas: 6.
+
 - Ejemplo: Entrada 9000 → 5.000 x1, 2.000 x2, 1.000 x0 (las demás en 0) · Total piezas: 3.
+
 - Ejemplo: Caso borde: entrada 0 → todas las denominaciones en 0 · Total piezas: 0.
+
 - Ejemplo: Caso borde: entrada 1000 → 1.000 x1 · Total piezas: 1.
 
+### casos propios 
+
+- Ejemplo: Caso borde: entrada 2 → todas las denominaciones en 0 · Total piezas: 0.
+
+- Ejemplo: Caso borde: entrada 50 → todas las denominaciones en 0 · Total piezas: 0.
 ### RESULTADOS ARROJADOS 
 
 - Entrada = 187000
@@ -54,6 +62,13 @@ Entrada: 0 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x 0, 2.000
 - Entrada = 1000
 Entrada: 1000 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x 0, 2.000 x 0, 1.000 x 1 | Total piezas: 1.
 
+-Entrada = 2
+Entrada: 2 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x
+0, 2.000 x 0, 1.000 x 0 | Total piezas: 0.
+
+Entrada = 50
+Entrada: 50 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x
+ 0, 2.000 x 0, 1.000 x 0 | Total piezas: 0.
 
 ## APLICACIÓN DE DESARROLLO DE EJERCICIO
 
@@ -68,6 +83,7 @@ Entrada: 1000 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x 0, 2.
 
 
 # TABLA DE PRUEBAS
+
 | Tipo de prueba | Entrada | Resultado esperado | Resultado obtenido | Estado |
 |---|---:|---|---|---|
 | Ejemplo 1 | 187.000 | 100.000 × 1, 50.000 × 1, 20.000 × 1, 10.000 × 1, 5.000 × 1, 2.000 × 1, 1.000 × 0. **Total: 6** | Coincide con el esperado | Correcto |
@@ -76,9 +92,6 @@ Entrada: 1000 → 100.000 x 0, 50.000 x 0, 20.000 x 0, 10.000 x 0, 5.000 x 0, 2.
 | Caso borde | 1.000 | 1.000 × 1 y las demás denominaciones en 0. **Total: 1** | Coincide con el esperado | Correcto |
 | Caso propio 1 | 200.000 | 100.000 × 2 y las demás denominaciones en 0. **Total: 2** | Coincide con el esperado | Correcto |
 | Caso propio 2 | 5.000.000 | 100.000 × 50 y las demás denominaciones en 0. **Total: 50** | Coincide con el esperado | Correcto |
-
-
-
 
 # Complejidad temporal y espacial
 
